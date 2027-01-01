@@ -1,0 +1,11 @@
+﻿No.,Step,Plan,Stop,Type,Who,Where,Equipment,Information,Feedback,Time,Reason for stopping,Notes
+0,Write the overall goal,Do 1 then 2 then 3,,,,,,,,,,
+1,Write the first subgoal,Do 1 then 2,,,,,,,,,,
+1.1,Write a step,,//,,,,,,,,,
+1.2,Write a step,,//,,,,,,,,,
+2,Write the second subgoal,"If [condition], do 1 otherwise 2",,,,,,,,,,
+2.1,Write a step,,//,,,,,,,,,
+2.2,Write a step,,//,,,,,,,,,
+3,Write the third subgoal,Do 1 and 2 in any order,,,,,,,,,,
+3.1,Write a step,,//,,,,,,,,,
+3.2,Write a step,,//,,,,,,,,,

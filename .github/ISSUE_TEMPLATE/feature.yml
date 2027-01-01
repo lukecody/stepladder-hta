@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement to Stepladder using fictional details only.
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: This discussion is public. Please omit names, organisations, locations, private analyses and work screenshots.
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you trying to do?
+      placeholder: Describe the task using the cup of tea demo.
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What would make that easier?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where would you use it?
+      options:
+        - Browser
+        - Mac
+        - Windows
+        - All platforms

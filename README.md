@@ -35,14 +35,21 @@ Do you choose the tea before the milk? Either order works. But if you fill the c
 | Errors | Review mistakes, consequences and recovery options |
 | Walkthrough | Follow a plan one decision at a time |
 
+<details>
+<summary>Watch the short demo of the tea analysis</summary>
+
+![Stepladder moves from the diagram to the error review and then walks through a choice](assets/tour.gif)
+
+</details>
+
 ## Save and share
 
 Stepladder keeps your analyses on your device. Choose **Save as → Stepladder file** to make an editable backup before switching devices or clearing browser data. Export a **PDF** for review or a **CSV** for a spreadsheet.
 
-[How to build an HTA](https://stepladder.madebytalking.com/guides/how-to-do-hta/) · [Writing plans](https://stepladder.madebytalking.com/guides/hta-plans/) · [Human error analysis](https://stepladder.madebytalking.com/guides/human-error-analysis/) · [Templates](https://stepladder.madebytalking.com/guides/#templates)
+[How to build an HTA](https://stepladder.madebytalking.com/guides/how-to-do-hta/) · [Writing plans](https://stepladder.madebytalking.com/guides/hta-plans/) · [Human error analysis](https://stepladder.madebytalking.com/guides/human-error-analysis/) · [Excel and CSV templates](templates/)
 
 ## Help and feedback
 
-[Help](https://stepladder.madebytalking.com/help/) · [Release notes](https://stepladder.madebytalking.com/releases/) · [Privacy](https://stepladder.madebytalking.com/privacy/)
+[Help](https://stepladder.madebytalking.com/help/) · [Release notes](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Suggest a feature](https://github.com/lukecody/stepladder-hta/issues/new?template=feature.yml) · [Privacy](https://stepladder.madebytalking.com/privacy/)
 
 This repository hosts the public project page. The editor source is private. If you open an issue, use a fictional example and remove personal details and workplace data from screenshots.

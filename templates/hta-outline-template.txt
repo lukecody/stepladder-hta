@@ -1,0 +1,14 @@
+Write the overall goal
+  Write the first subgoal
+    Write a step //
+    Write a step //
+  Write the second subgoal
+    Write a step //
+    Write a step //
+  Write the third subgoal
+    Write a step //
+    Write a step //
+Plan 0: Do 1 then 2 then 3
+Plan 1: Do 1 then 2
+Plan 2: If [condition], do 1 otherwise 2
+Plan 3: Do 1 and 2 in any order
